@@ -4,7 +4,7 @@
   <link rel="alternate" type="text/html" href="https://status.it.ubc.ca"/>
   <link rel="self" type="application/atom+xml" href="https://status.it.ubc.ca/history.atom"/>
   <title>UBC Status - Incident History</title>
-  <updated>2026-12-04T11:59:27-07:00</updated>
+  <updated>2026-12-04T22:29:39-07:00</updated>
   <author>
     <name>UBC</name>
   </author>
@@ -25,6 +25,14 @@
     <content type="html">&lt;p&gt;&lt;strong&gt;THIS IS A SCHEDULED EVENT Dec &lt;var data-var='date'&gt;11&lt;/var&gt;, &lt;var data-var='time'&gt;22:00&lt;/var&gt; MST &amp;nbsp;-&amp;nbsp; Dec &lt;var data-var='date'&gt;12&lt;/var&gt;, &lt;var data-var='time'&gt;01:00&lt;/var&gt; MST&lt;/strong&gt;&lt;/p&gt; &lt;p&gt; &lt;small&gt;Nov &lt;var data-var='date'&gt;23&lt;/var&gt;, &lt;var data-var='time'&gt;10:26&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - Please be advised that on December 11, 2026, 22:00 PT to December 12, 2026, 05:00 PT, Workday will be undergoing scheduled maintenance as part of its monthly service update. The system will remain accessible during the scheduled maintenance period but it is advised not to run critical processes and tasks&lt;br /&gt;Learn about Workday Support at UBC and other available resources on isc.ubc.ca. &lt;/p&gt;</content>
   </entry>
   <entry>
+    <id>tag:status.it.ubc.ca,2005:Incident/32149327</id>
+    <published>2026-12-10T09:00:00-07:00</published>
+    <updated>2026-12-04T16:33:34-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://status.it.ubc.ca/incidents/xm22j0sl259d"/>
+    <title>UBC SharePoint Maintenance Thursday, December 10, 2026 09:00 PCT to 17:00 PCT</title>
+    <content type="html">&lt;p&gt;&lt;strong&gt;THIS IS A SCHEDULED EVENT Dec &lt;var data-var='date'&gt;10&lt;/var&gt;, &lt;var data-var='time'&gt;09:00&lt;/var&gt; - &lt;var data-var='time'&gt;17:00&lt;/var&gt; MST&lt;/strong&gt;&lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt; 4&lt;/var&gt;, &lt;var data-var='time'&gt;16:33&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - On Thursday, December 10, 2026 from 09:00 PCT to 17:00 PCT, the UBC SharePoint Software as a Service (SaaS) service will be undergoing maintenance. During this maintenance window, SharePoint on-prem sites will be accessible as no interruptions to the service are expected. &lt;/p&gt;</content>
+  </entry>
+  <entry>
     <id>tag:status.it.ubc.ca,2005:Incident/32134265</id>
     <published>2026-12-09T09:30:00-07:00</published>
     <updated>2026-12-03T08:04:06-07:00</updated>
@@ -42,11 +50,11 @@
   </entry>
   <entry>
     <id>tag:status.it.ubc.ca,2005:Incident/32021704</id>
-    <published>2026-12-04T22:00:00-07:00</published>
-    <updated>2026-11-23T10:25:57-07:00</updated>
+    <published>2026-12-04T22:00:08-07:00</published>
+    <updated>2026-12-04T22:00:08-07:00</updated>
     <link rel="alternate" type="text/html" href="https://status.it.ubc.ca/incidents/jmj5fljf7m71"/>
     <title>Workday Scheduled Weekly Maintenance December 04, 2026, 22:00 PCT to December 05, 2026, 01:00 PCT</title>
-    <content type="html">&lt;p&gt;&lt;strong&gt;THIS IS A SCHEDULED EVENT Dec &lt;var data-var='date'&gt;4&lt;/var&gt;, &lt;var data-var='time'&gt;22:00&lt;/var&gt; MST &amp;nbsp;-&amp;nbsp; Dec &lt;var data-var='date'&gt;5&lt;/var&gt;, &lt;var data-var='time'&gt;01:00&lt;/var&gt; MST&lt;/strong&gt;&lt;/p&gt; &lt;p&gt; &lt;small&gt;Nov &lt;var data-var='date'&gt;23&lt;/var&gt;, &lt;var data-var='time'&gt;10:25&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - Please be advised that on December 04, 2026, 22:00 PCT to December 05, 2026, 01:00 PCT, Workday will be undergoing scheduled maintenance as part of its weekly service update. The system will remain accessible during the scheduled maintenance period but it is advised not to run critical processes and tasks. &lt;br /&gt;Learn about Workday Support at UBC and other available resources on isc.ubc.ca. &lt;/p&gt;</content>
+    <content type="html">&lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt; 4&lt;/var&gt;, &lt;var data-var='time'&gt;22:00&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;In progress&lt;/strong&gt; - Scheduled maintenance is currently in progress. We will provide updates as necessary. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Nov &lt;var data-var='date'&gt;23&lt;/var&gt;, &lt;var data-var='time'&gt;10:25&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - Please be advised that on December 04, 2026, 22:00 PCT to December 05, 2026, 01:00 PCT, Workday will be undergoing scheduled maintenance as part of its weekly service update. The system will remain accessible during the scheduled maintenance period but it is advised not to run critical processes and tasks. &lt;br /&gt;Learn about Workday Support at UBC and other available resources on isc.ubc.ca. &lt;/p&gt;</content>
   </entry>
   <entry>
     <id>tag:status.it.ubc.ca,2005:Incident/32111920</id>
@@ -199,13 +207,5 @@
     <link rel="alternate" type="text/html" href="https://status.it.ubc.ca/incidents/0jwf3vms2620"/>
     <title>Enterprise Automation and Solution Delivery services maintenance for Exam Management from November 26, 2026, 14:00-16:00 PCT</title>
     <content type="html">&lt;p&gt; &lt;small&gt;Nov &lt;var data-var='date'&gt;26&lt;/var&gt;, &lt;var data-var='time'&gt;16:01&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Completed&lt;/strong&gt; - The scheduled maintenance has been completed. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Nov &lt;var data-var='date'&gt;26&lt;/var&gt;, &lt;var data-var='time'&gt;14:00&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;In progress&lt;/strong&gt; - Scheduled maintenance is currently in progress. We will provide updates as necessary. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Nov &lt;var data-var='date'&gt;26&lt;/var&gt;, &lt;var data-var='time'&gt;10:17&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - Enterprise Automation and Solution Delivery services maintenance for Exam Management from November 26, 2026, 14:00-16:00 PCT&lt;br /&gt;&lt;br /&gt;The EASD Team will be releasing software updates that may affect Exam services&lt;br /&gt;&lt;br /&gt;During this maintenance window there may be a brief interruption to the apps and services for &lt;30 min from 14:00 - 14:30 during deployment&lt;br /&gt;Release activities will be completed between from  November 26, 2026 14:00 -16:00 &lt;br /&gt;Apps/Services:&lt;br /&gt;&lt;br /&gt;Bug fixes / Enhancement for Exam Application and Exam Requirement&lt;br /&gt;Fix to add Exam location Type description attribute to scheduling adapter &lt;br /&gt;&lt;br /&gt;Impacts:&lt;br /&gt;&lt;br /&gt;No other impacts to end users.&lt;br /&gt;Reason for maintenance:&lt;br /&gt;&lt;br /&gt;IRP Student: Exams enhancements &amp; bug fixes&lt;br /&gt;Release Plan: https://confluence.it.ubc.ca/x/vwSNH &lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:status.it.ubc.ca,2005:Incident/32058682</id>
-    <published>2026-11-26T16:00:08-07:00</published>
-    <updated>2026-11-26T16:00:08-07:00</updated>
-    <link rel="alternate" type="text/html" href="https://status.it.ubc.ca/incidents/5k3t45dw459r"/>
-    <title>Enterprise Automation and Solution Delivery services maintenance for Appian CRSS, SEI Review, CNVM, Activity Transfer on Nov 26, 2026 10:00-16:00 PCT</title>
-    <content type="html">&lt;p&gt; &lt;small&gt;Nov &lt;var data-var='date'&gt;26&lt;/var&gt;, &lt;var data-var='time'&gt;16:00&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Completed&lt;/strong&gt; - The scheduled maintenance has been completed. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Nov &lt;var data-var='date'&gt;26&lt;/var&gt;, &lt;var data-var='time'&gt;10:22&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;In progress&lt;/strong&gt; - Scheduled maintenance is currently in progress. We will provide updates as necessary. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Nov &lt;var data-var='date'&gt;26&lt;/var&gt;, &lt;var data-var='time'&gt;10:21&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - Enterprise Automation and Solution Delivery services maintenance for Appian CRSS, SEI Review, CNVM, Activity Transfer on Nov 26, 2026 10:00-16:00 PCT&lt;br /&gt;&lt;br /&gt;Release Impact&lt;br /&gt;Potential interruption may impact to end users during the package deployment from 10:00 to 16:00, else no other impact to end users.&lt;br /&gt;&lt;br /&gt;Impacted Services:&lt;br /&gt;&lt;br /&gt;SEI Review: Fix issues with actions buttons on the Course Sections Listing screen&lt;br /&gt;SEI Review: Fix teaching assignments sync problem &lt;br /&gt;FGST: Stop cutting off leading zeros in Student IDs in downloaded files&lt;br /&gt;FGST: Fix an error in Student Roster display&lt;br /&gt;CRSS: Modify conditions for triggering transfer after student set modifications (UBC-O)&lt;br /&gt;CNVM: Remove two questions from CNVM application&lt;br /&gt;CNVM: Create new post-ceremony status&lt;br /&gt;&lt;br /&gt;&lt;br /&gt;Release Plan:  https://confluence.it.ubc.ca/x/G75VH &lt;/p&gt;</content>
   </entry>
 </feed>
