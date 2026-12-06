@@ -4,7 +4,7 @@
   <link rel="alternate" type="text/html" href="https://status.it.ubc.ca"/>
   <link rel="self" type="application/atom+xml" href="https://status.it.ubc.ca/history.atom"/>
   <title>UBC Status - Incident History</title>
-  <updated>2026-12-05T14:04:17-07:00</updated>
+  <updated>2026-12-05T22:29:21-07:00</updated>
   <author>
     <name>UBC</name>
   </author>
@@ -39,6 +39,14 @@
     <link rel="alternate" type="text/html" href="https://status.it.ubc.ca/incidents/4ly6pvgnhbnf"/>
     <title>EASD MuleSoft Runtime Patch - December 9, 2026 - 09:30-17:00 PCT</title>
     <content type="html">&lt;p&gt;&lt;strong&gt;THIS IS A SCHEDULED EVENT Dec &lt;var data-var='date'&gt;9&lt;/var&gt;, &lt;var data-var='time'&gt;09:30&lt;/var&gt; - &lt;var data-var='time'&gt;17:00&lt;/var&gt; MST&lt;/strong&gt;&lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt; 3&lt;/var&gt;, &lt;var data-var='time'&gt;08:04&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - Nine MuleSoft applications will undergo minor runtime configuration changes to optimize their performance.&lt;br /&gt;The maintenance activity restarts and implements a minor configuration change for the following APIs:&lt;br /&gt;•	ubc-iec--external-suppliers--3&lt;br /&gt;•	ubc-iec--sras–2&lt;br /&gt;•	ubc-iec--sits-gra--1 &lt;br /&gt;&lt;br /&gt;•	ubc-iec--mule-test-app--2 &lt;br /&gt;•	ubc-iec--ggx--v2 &lt;br /&gt;•	ubc-iec--odmt-service--1 &lt;br /&gt;•	ubc-iec--translink--1 &lt;br /&gt;•	ubc-iec--any-account--1 &lt;br /&gt;•	ubc-iec--merge-opportunity--1 &lt;br /&gt;&lt;br /&gt;Service Impact:&lt;br /&gt;•	No downtime or impact to EASD production applications, including MuleSoft and Tomcat services, are expected.&lt;br /&gt;•	No disruption to business services is anticipated.&lt;br /&gt;•	No impact to IAM.&lt;br /&gt;&lt;br /&gt;No action is required from API consumers. &lt;br /&gt;Release Plan: hxxps://confluence.it.ubc.ca/x/6IK1H &lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:status.it.ubc.ca,2005:Incident/32159428</id>
+    <published>2026-12-05T18:17:30-07:00</published>
+    <updated>2026-12-05T18:17:30-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://status.it.ubc.ca/incidents/6t05771dwzv4"/>
+    <title>CWL MyAccount Service Degradaton - December 5, 2026, 14:40 PCT</title>
+    <content type="html">&lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt; 5&lt;/var&gt;, &lt;var data-var='time'&gt;18:17&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Investigating&lt;/strong&gt; - The CWL myAccount web application has been experiencing a service degradation due to an operational issue.&lt;br /&gt;&lt;br /&gt;The Email/Question Password Recovery self-service features are currently unavailable.&lt;br /&gt;&lt;br /&gt;Our development team is aware of the issue and are working to restore the affected functionality soon.&lt;br /&gt;&lt;br /&gt;Users requiring password recovery assistance will need to contact the IT Service Centre (ITSC), &lt;/p&gt;</content>
   </entry>
   <entry>
     <id>tag:status.it.ubc.ca,2005:Incident/32125984</id>
@@ -199,13 +207,5 @@
     <link rel="alternate" type="text/html" href="https://status.it.ubc.ca/incidents/4vnmxns9q84k"/>
     <title>JIRA Maintenance November 26, 2026, 20:00-22:00 PCT</title>
     <content type="html">&lt;p&gt; &lt;small&gt;Nov &lt;var data-var='date'&gt;26&lt;/var&gt;, &lt;var data-var='time'&gt;22:00&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Completed&lt;/strong&gt; - The scheduled maintenance has been completed. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Nov &lt;var data-var='date'&gt;26&lt;/var&gt;, &lt;var data-var='time'&gt;20:01&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;In progress&lt;/strong&gt; - Scheduled maintenance is currently in progress. We will provide updates as necessary. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Nov &lt;var data-var='date'&gt;23&lt;/var&gt;, &lt;var data-var='time'&gt;10:41&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - JIRA will be undergoing scheduled maintenance for security patching from November 26, 2026, 20:00-22:00 PCT. &lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:status.it.ubc.ca,2005:Incident/32058658</id>
-    <published>2026-11-26T16:01:07-07:00</published>
-    <updated>2026-11-26T16:01:07-07:00</updated>
-    <link rel="alternate" type="text/html" href="https://status.it.ubc.ca/incidents/0jwf3vms2620"/>
-    <title>Enterprise Automation and Solution Delivery services maintenance for Exam Management from November 26, 2026, 14:00-16:00 PCT</title>
-    <content type="html">&lt;p&gt; &lt;small&gt;Nov &lt;var data-var='date'&gt;26&lt;/var&gt;, &lt;var data-var='time'&gt;16:01&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Completed&lt;/strong&gt; - The scheduled maintenance has been completed. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Nov &lt;var data-var='date'&gt;26&lt;/var&gt;, &lt;var data-var='time'&gt;14:00&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;In progress&lt;/strong&gt; - Scheduled maintenance is currently in progress. We will provide updates as necessary. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Nov &lt;var data-var='date'&gt;26&lt;/var&gt;, &lt;var data-var='time'&gt;10:17&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - Enterprise Automation and Solution Delivery services maintenance for Exam Management from November 26, 2026, 14:00-16:00 PCT&lt;br /&gt;&lt;br /&gt;The EASD Team will be releasing software updates that may affect Exam services&lt;br /&gt;&lt;br /&gt;During this maintenance window there may be a brief interruption to the apps and services for &lt;30 min from 14:00 - 14:30 during deployment&lt;br /&gt;Release activities will be completed between from  November 26, 2026 14:00 -16:00 &lt;br /&gt;Apps/Services:&lt;br /&gt;&lt;br /&gt;Bug fixes / Enhancement for Exam Application and Exam Requirement&lt;br /&gt;Fix to add Exam location Type description attribute to scheduling adapter &lt;br /&gt;&lt;br /&gt;Impacts:&lt;br /&gt;&lt;br /&gt;No other impacts to end users.&lt;br /&gt;Reason for maintenance:&lt;br /&gt;&lt;br /&gt;IRP Student: Exams enhancements &amp; bug fixes&lt;br /&gt;Release Plan: https://confluence.it.ubc.ca/x/vwSNH &lt;/p&gt;</content>
   </entry>
 </feed>
