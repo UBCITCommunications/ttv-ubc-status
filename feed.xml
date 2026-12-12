@@ -4,7 +4,7 @@
   <link rel="alternate" type="text/html" href="https://status.it.ubc.ca"/>
   <link rel="self" type="application/atom+xml" href="https://status.it.ubc.ca/history.atom"/>
   <title>UBC Status - Incident History</title>
-  <updated>2026-12-11T22:00:09-07:00</updated>
+  <updated>2026-12-12T14:09:16-07:00</updated>
   <author>
     <name>UBC</name>
   </author>
@@ -50,11 +50,11 @@
   </entry>
   <entry>
     <id>tag:status.it.ubc.ca,2005:Incident/32021711</id>
-    <published>2026-12-11T22:00:09-07:00</published>
-    <updated>2026-12-11T22:00:09-07:00</updated>
+    <published>2026-12-12T01:00:08-07:00</published>
+    <updated>2026-12-12T01:00:08-07:00</updated>
     <link rel="alternate" type="text/html" href="https://status.it.ubc.ca/incidents/4jn145w5lgr6"/>
     <title>Workday Scheduled Monthly Maintenance and Weekly Service Update December 11, 2026, 22:00 PCT to December 12, 2026, 05:00 PCT</title>
-    <content type="html">&lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;11&lt;/var&gt;, &lt;var data-var='time'&gt;22:00&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;In progress&lt;/strong&gt; - Scheduled maintenance is currently in progress. We will provide updates as necessary. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Nov &lt;var data-var='date'&gt;23&lt;/var&gt;, &lt;var data-var='time'&gt;10:26&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - Please be advised that on December 11, 2026, 22:00 PT to December 12, 2026, 05:00 PT, Workday will be undergoing scheduled maintenance as part of its monthly service update. The system will remain accessible during the scheduled maintenance period but it is advised not to run critical processes and tasks&lt;br /&gt;Learn about Workday Support at UBC and other available resources on isc.ubc.ca. &lt;/p&gt;</content>
+    <content type="html">&lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;12&lt;/var&gt;, &lt;var data-var='time'&gt;01:00&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Completed&lt;/strong&gt; - The scheduled maintenance has been completed. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;11&lt;/var&gt;, &lt;var data-var='time'&gt;22:00&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;In progress&lt;/strong&gt; - Scheduled maintenance is currently in progress. We will provide updates as necessary. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Nov &lt;var data-var='date'&gt;23&lt;/var&gt;, &lt;var data-var='time'&gt;10:26&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - Please be advised that on December 11, 2026, 22:00 PT to December 12, 2026, 05:00 PT, Workday will be undergoing scheduled maintenance as part of its monthly service update. The system will remain accessible during the scheduled maintenance period but it is advised not to run critical processes and tasks&lt;br /&gt;Learn about Workday Support at UBC and other available resources on isc.ubc.ca. &lt;/p&gt;</content>
   </entry>
   <entry>
     <id>tag:status.it.ubc.ca,2005:Incident/32218590</id>
