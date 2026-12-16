@@ -4,10 +4,18 @@
   <link rel="alternate" type="text/html" href="https://status.it.ubc.ca"/>
   <link rel="self" type="application/atom+xml" href="https://status.it.ubc.ca/history.atom"/>
   <title>UBC Status - Incident History</title>
-  <updated>2026-12-16T09:34:29-07:00</updated>
+  <updated>2026-12-16T16:14:41-07:00</updated>
   <author>
     <name>UBC</name>
   </author>
+  <entry>
+    <id>tag:status.it.ubc.ca,2005:Incident/32270770</id>
+    <published>2027-01-27T01:00:00-07:00</published>
+    <updated>2026-12-16T14:15:58-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://status.it.ubc.ca/incidents/bh3tnnk0n114"/>
+    <title>TouchNet PROD Site - Scheduled Maintenance Jan 27, 2027 - 01:00 PCT to Jan 27, 2027 - 05:00 PCT</title>
+    <content type="html">&lt;p&gt;&lt;strong&gt;THIS IS A SCHEDULED EVENT Jan &lt;var data-var='date'&gt;27&lt;/var&gt;, &lt;var data-var='year'&gt;2027&lt;/var&gt;, &lt;var data-var='time'&gt;01:00&lt;/var&gt; - &lt;var data-var='time'&gt;05:00&lt;/var&gt; MST&lt;/strong&gt;&lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;16&lt;/var&gt;, &lt;var data-var='time'&gt;14:15&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - The TouchNet PROD site will be undergoing scheduled maintenance. During the update window the TouchNet PROD site will be offline for logging in by staff as a TouchNet user and for customers making new payments. During this time when the payor clicks "pay now" TouchNet will display a screen informing the payor that the system is off line for maintenance and to try again after the system is back online. &lt;br /&gt;For any questions please contact dpp.support@ubc.ca &lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>tag:status.it.ubc.ca,2005:Incident/32193313</id>
     <published>2027-01-12T18:00:00-07:00</published>
@@ -15,6 +23,14 @@
     <link rel="alternate" type="text/html" href="https://status.it.ubc.ca/incidents/7xpbv8gbht6y"/>
     <title>CWL MyAccount Maintenance on January 12, 2027 18:00 - 21:00 PCT</title>
     <content type="html">&lt;p&gt;&lt;strong&gt;THIS IS A SCHEDULED EVENT Jan &lt;var data-var='date'&gt;12&lt;/var&gt;, &lt;var data-var='year'&gt;2027&lt;/var&gt;, &lt;var data-var='time'&gt;18:00&lt;/var&gt; - &lt;var data-var='time'&gt;21:00&lt;/var&gt; MST&lt;/strong&gt;&lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt; 9&lt;/var&gt;, &lt;var data-var='time'&gt;08:57&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - The UBC myAccount service will be undergoing maintenance on January 12, 2027 18:00 - 21:00 PCT.&lt;br /&gt;There is an anticipated service interuption of 10 - 30   minutes during the maintenance window.&lt;br /&gt;We will be updating myAccount as part of the maintenance. &lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:status.it.ubc.ca,2005:Incident/32270748</id>
+    <published>2027-01-06T06:00:00-07:00</published>
+    <updated>2026-12-16T14:14:02-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://status.it.ubc.ca/incidents/hnxgy1jlvkmb"/>
+    <title>TouchNet TEST Site - Scheduled Maintenance Jan 06, 2027 - 06:00 PCT to Jan 06, 2027 - 18:00 PCT</title>
+    <content type="html">&lt;p&gt;&lt;strong&gt;THIS IS A SCHEDULED EVENT Jan &lt;var data-var='date'&gt;6&lt;/var&gt;, &lt;var data-var='year'&gt;2027&lt;/var&gt;, &lt;var data-var='time'&gt;06:00&lt;/var&gt; - &lt;var data-var='time'&gt;18:00&lt;/var&gt; MST&lt;/strong&gt;&lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;16&lt;/var&gt;, &lt;var data-var='time'&gt;14:14&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - The TouchNet TEST site will be undergoing scheduled maintenance. During the update window the TouchNet TEST site will be offline for logging in by staff as a TouchNet user and for making TEST payments. &lt;br /&gt;For any questions please contact dpp.support@ubc.ca &lt;/p&gt;</content>
   </entry>
   <entry>
     <id>tag:status.it.ubc.ca,2005:Incident/32260656</id>
@@ -63,6 +79,14 @@
     <link rel="alternate" type="text/html" href="https://status.it.ubc.ca/incidents/gc25627p85q6"/>
     <title>UBCIT eSAM Servers Maintenance December 17, 2026, 18:00-21:00 PT</title>
     <content type="html">&lt;p&gt;&lt;strong&gt;THIS IS A SCHEDULED EVENT Dec &lt;var data-var='date'&gt;17&lt;/var&gt;, &lt;var data-var='time'&gt;18:00&lt;/var&gt; - &lt;var data-var='time'&gt;21:00&lt;/var&gt; MST&lt;/strong&gt;&lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt; 8&lt;/var&gt;, &lt;var data-var='time'&gt;10:22&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - UBCIT will be performing maintenance on the eSAM component and vault servers on December 17, 2026, 18:00-21:00 PT. This change will affect both UBC campuses.&lt;br /&gt;&lt;br /&gt;Users will intermittently not be able to login to any servers managed by eSAM, nor retrieve any credentials via the eSAM Web UI throughout the maintanance window. &lt;br /&gt;&lt;br /&gt;Any connections terminated while a component is being rebooted can be reconnected to the secondary node. All connections will be terminated and users won't be able to reconnect while we patch the vault servers (which typically lasts around 30 minutes) during this window. &lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:status.it.ubc.ca,2005:Incident/32269698</id>
+    <published>2026-12-16T20:00:00-07:00</published>
+    <updated>2026-12-16T12:14:42-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://status.it.ubc.ca/incidents/x6hkgdt3h6qc"/>
+    <title>UBC IT Network - MyVPN software upgrade, December 16 2026 20:00 -23:59 PCT</title>
+    <content type="html">&lt;p&gt;&lt;strong&gt;THIS IS A SCHEDULED EVENT Dec &lt;var data-var='date'&gt;16&lt;/var&gt;, &lt;var data-var='time'&gt;20:00&lt;/var&gt; - &lt;var data-var='time'&gt;23:59&lt;/var&gt; MST&lt;/strong&gt;&lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;16&lt;/var&gt;, &lt;var data-var='time'&gt;12:14&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - UBC IT Network team will perform MyVPN software upgrade for Vancouver and Okanagan campus on December 16, 2026 from 20:00 to 23:59 PCT. There is no outage expected during the maintenance window. &lt;/p&gt;</content>
   </entry>
   <entry>
     <id>tag:status.it.ubc.ca,2005:Incident/32261791</id>
@@ -183,29 +207,5 @@
     <link rel="alternate" type="text/html" href="https://status.it.ubc.ca/incidents/4ly6pvgnhbnf"/>
     <title>EASD MuleSoft Runtime Patch - December 9, 2026 - 09:30-17:00 PCT</title>
     <content type="html">&lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt; 9&lt;/var&gt;, &lt;var data-var='time'&gt;17:01&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Completed&lt;/strong&gt; - The scheduled maintenance has been completed. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt; 9&lt;/var&gt;, &lt;var data-var='time'&gt;09:30&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;In progress&lt;/strong&gt; - Scheduled maintenance is currently in progress. We will provide updates as necessary. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt; 3&lt;/var&gt;, &lt;var data-var='time'&gt;08:04&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - Nine MuleSoft applications will undergo minor runtime configuration changes to optimize their performance.&lt;br /&gt;The maintenance activity restarts and implements a minor configuration change for the following APIs:&lt;br /&gt;•	ubc-iec--external-suppliers--3&lt;br /&gt;•	ubc-iec--sras–2&lt;br /&gt;•	ubc-iec--sits-gra--1 &lt;br /&gt;&lt;br /&gt;•	ubc-iec--mule-test-app--2 &lt;br /&gt;•	ubc-iec--ggx--v2 &lt;br /&gt;•	ubc-iec--odmt-service--1 &lt;br /&gt;•	ubc-iec--translink--1 &lt;br /&gt;•	ubc-iec--any-account--1 &lt;br /&gt;•	ubc-iec--merge-opportunity--1 &lt;br /&gt;&lt;br /&gt;Service Impact:&lt;br /&gt;•	No downtime or impact to EASD production applications, including MuleSoft and Tomcat services, are expected.&lt;br /&gt;•	No disruption to business services is anticipated.&lt;br /&gt;•	No impact to IAM.&lt;br /&gt;&lt;br /&gt;No action is required from API consumers. &lt;br /&gt;Release Plan: hxxps://confluence.it.ubc.ca/x/6IK1H &lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:status.it.ubc.ca,2005:Incident/32175127</id>
-    <published>2026-12-09T17:00:08-07:00</published>
-    <updated>2026-12-09T17:00:08-07:00</updated>
-    <link rel="alternate" type="text/html" href="https://status.it.ubc.ca/incidents/px8dwwv6k5m1"/>
-    <title>UBC Official Document Management Tool (ODMT)  Maintenance December 9, 2026, 16:00-17:00 PCT</title>
-    <content type="html">&lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt; 9&lt;/var&gt;, &lt;var data-var='time'&gt;17:00&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Completed&lt;/strong&gt; - The scheduled maintenance has been completed. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt; 9&lt;/var&gt;, &lt;var data-var='time'&gt;16:00&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;In progress&lt;/strong&gt; - Scheduled maintenance is currently in progress. We will provide updates as necessary. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt; 7&lt;/var&gt;, &lt;var data-var='time'&gt;10:42&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - The UBC Official Document Management Tool (ODMT) will undergo planned maintenance on December 9, 2026 between 16:00 and 17:00 PCT during which, users will be unable to access the tool. &lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:status.it.ubc.ca,2005:Incident/32184357</id>
-    <published>2026-12-09T16:20:07-07:00</published>
-    <updated>2026-12-09T16:20:07-07:00</updated>
-    <link rel="alternate" type="text/html" href="https://status.it.ubc.ca/incidents/z3tt30fwtf8x"/>
-    <title>Enterprise Automation &amp; Solution Delivery (EASD) services maintenance  on 08 Dec 2026 10:00 - 09 Dec 2026 16:00</title>
-    <content type="html">&lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt; 9&lt;/var&gt;, &lt;var data-var='time'&gt;16:20&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Completed&lt;/strong&gt; - The scheduled maintenance has been completed. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt; 8&lt;/var&gt;, &lt;var data-var='time'&gt;10:20&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;In progress&lt;/strong&gt; - Scheduled maintenance is currently in progress. We will provide updates as necessary. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt; 8&lt;/var&gt;, &lt;var data-var='time'&gt;10:19&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - The common services team will be releasing software updates that may affect any of the following apis:&lt;br /&gt;&lt;br /&gt;academic/v4&lt;br /&gt;academic/v5&lt;br /&gt;cache/v1&lt;br /&gt;hcm/v8&lt;br /&gt;person/v2&lt;br /&gt;student-financial/v2&lt;br /&gt;student-financial/v3&lt;br /&gt;workday-security/v1&lt;br /&gt;workday-student/v2&lt;br /&gt;mule-test-app/v2&lt;br /&gt;Release Notes&lt;br /&gt;&lt;br /&gt;See "Release Notes" section in the release plan: https://confluence.it.ubc.ca/x/u0qYGw&lt;br /&gt;Impact&lt;br /&gt;&lt;br /&gt;Cache API will be offline for 5-15 minutes on 08 Dec 2026 - No External Impact.&lt;br /&gt;additional Events may be generated on the release date or the upcoming Friday evening&lt;br /&gt;API Events may be delayed for up to an hour &lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:status.it.ubc.ca,2005:Incident/32194060</id>
-    <published>2026-12-09T11:31:07-07:00</published>
-    <updated>2026-12-09T11:31:07-07:00</updated>
-    <link rel="alternate" type="text/html" href="https://status.it.ubc.ca/incidents/29psythnp0qt"/>
-    <title>CWL MyAccount Maintenance on December 9, 2026 10:30 - 11:30 PT</title>
-    <content type="html">&lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt; 9&lt;/var&gt;, &lt;var data-var='time'&gt;11:31&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Completed&lt;/strong&gt; - The scheduled maintenance has been completed. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt; 9&lt;/var&gt;, &lt;var data-var='time'&gt;10:31&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;In progress&lt;/strong&gt; - Scheduled maintenance is currently in progress. We will provide updates as necessary. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt; 9&lt;/var&gt;, &lt;var data-var='time'&gt;10:30&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - The UBC myAccount service will be undergoing maintenance on December 9, 2026 10:30 - 11:30 PT&lt;br /&gt;There is an anticipated service interuption of 5 - 10  minutes during the maintenance window. &lt;/p&gt;</content>
   </entry>
 </feed>
