@@ -4,7 +4,7 @@
   <link rel="alternate" type="text/html" href="https://status.it.ubc.ca"/>
   <link rel="self" type="application/atom+xml" href="https://status.it.ubc.ca/history.atom"/>
   <title>UBC Status - Incident History</title>
-  <updated>2026-12-14T17:04:38-07:00</updated>
+  <updated>2026-12-15T18:35:40-07:00</updated>
   <author>
     <name>UBC</name>
   </author>
@@ -15,6 +15,22 @@
     <link rel="alternate" type="text/html" href="https://status.it.ubc.ca/incidents/7xpbv8gbht6y"/>
     <title>CWL MyAccount Maintenance on January 12, 2027 18:00 - 21:00 PCT</title>
     <content type="html">&lt;p&gt;&lt;strong&gt;THIS IS A SCHEDULED EVENT Jan &lt;var data-var='date'&gt;12&lt;/var&gt;, &lt;var data-var='year'&gt;2027&lt;/var&gt;, &lt;var data-var='time'&gt;18:00&lt;/var&gt; - &lt;var data-var='time'&gt;21:00&lt;/var&gt; MST&lt;/strong&gt;&lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt; 9&lt;/var&gt;, &lt;var data-var='time'&gt;08:57&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - The UBC myAccount service will be undergoing maintenance on January 12, 2027 18:00 - 21:00 PCT.&lt;br /&gt;There is an anticipated service interuption of 10 - 30   minutes during the maintenance window.&lt;br /&gt;We will be updating myAccount as part of the maintenance. &lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:status.it.ubc.ca,2005:Incident/32260656</id>
+    <published>2027-01-02T08:00:00-07:00</published>
+    <updated>2026-12-15T14:27:43-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://status.it.ubc.ca/incidents/rxpsy487w1qm"/>
+    <title>UBC GitHub Maintenance January 2, 2027 08:00-21:00 PCT</title>
+    <content type="html">&lt;p&gt;&lt;strong&gt;THIS IS A SCHEDULED EVENT Jan &lt;var data-var='date'&gt;2&lt;/var&gt;, &lt;var data-var='year'&gt;2027&lt;/var&gt;, &lt;var data-var='time'&gt;08:00&lt;/var&gt; - &lt;var data-var='time'&gt;21:00&lt;/var&gt; MST&lt;/strong&gt;&lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;15&lt;/var&gt;, &lt;var data-var='time'&gt;14:27&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - UBC GitHub will be unavailable January 2, 2027 08:00 to 21:00 PCT for scheduled maintenance. UBC GitHub (github.ubc.ca.) and its affiliated services will be unavailable during the upgrade. &lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:status.it.ubc.ca,2005:Incident/32260703</id>
+    <published>2026-12-29T20:00:00-07:00</published>
+    <updated>2026-12-15T14:31:49-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://status.it.ubc.ca/incidents/dbrtpz3vq7jj"/>
+    <title>Okanagan Campus Telephone System Maintenance December 29, 2026 20:00 - 22:00 PCT</title>
+    <content type="html">&lt;p&gt;&lt;strong&gt;THIS IS A SCHEDULED EVENT Dec &lt;var data-var='date'&gt;29&lt;/var&gt;, &lt;var data-var='time'&gt;20:00&lt;/var&gt; - &lt;var data-var='time'&gt;22:00&lt;/var&gt; MST&lt;/strong&gt;&lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;15&lt;/var&gt;, &lt;var data-var='time'&gt;14:31&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - The Okanagan campus voice services team will be performing maintenance on the Okanagan campus telephone system on December 29, 2026 between 20:00 and 22:00 PCT. A short disruption to telephone calls might be experienced during this time. &lt;/p&gt;</content>
   </entry>
   <entry>
     <id>tag:status.it.ubc.ca,2005:Incident/32206677</id>
@@ -33,12 +49,28 @@
     <content type="html">&lt;p&gt;&lt;strong&gt;THIS IS A SCHEDULED EVENT Dec &lt;var data-var='date'&gt;23&lt;/var&gt;, &lt;var data-var='time'&gt;08:00&lt;/var&gt; - &lt;var data-var='time'&gt;11:00&lt;/var&gt; MST&lt;/strong&gt;&lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;10&lt;/var&gt;, &lt;var data-var='time'&gt;14:25&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - The Okanagan Residence Network will be periodically unavailable on Wednesday, December 23, 2026, from  08:00 to 11:00 PCT for scheduled maintenance.  Multiple buildings/locations will be affected.  During the maintenance, voice, data, and wireless services will be periodically unavailable in the affected buildings. &lt;/p&gt;</content>
   </entry>
   <entry>
+    <id>tag:status.it.ubc.ca,2005:Incident/32260741</id>
+    <published>2026-12-19T09:00:00-07:00</published>
+    <updated>2026-12-15T14:35:19-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://status.it.ubc.ca/incidents/00ckpbqbdnxr"/>
+    <title>Green College Application Server Maintenance - December 19, 2026 09:00 PCT - December 19, 2026 17:00 PCT</title>
+    <content type="html">&lt;p&gt;&lt;strong&gt;THIS IS A SCHEDULED EVENT Dec &lt;var data-var='date'&gt;19&lt;/var&gt;, &lt;var data-var='time'&gt;09:00&lt;/var&gt; - &lt;var data-var='time'&gt;17:00&lt;/var&gt; MST&lt;/strong&gt;&lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;15&lt;/var&gt;, &lt;var data-var='time'&gt;14:35&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - Maintenance will be performed on the Green College Application server from December 19, 2026 09:00 PCT to December 19, 2026 17:00 PCT.  During this period, the server will not be  available. &lt;/p&gt;</content>
+  </entry>
+  <entry>
     <id>tag:status.it.ubc.ca,2005:Incident/32184380</id>
     <published>2026-12-17T18:00:00-07:00</published>
     <updated>2026-12-08T10:22:03-07:00</updated>
     <link rel="alternate" type="text/html" href="https://status.it.ubc.ca/incidents/gc25627p85q6"/>
     <title>UBCIT eSAM Servers Maintenance December 17, 2026, 18:00-21:00 PT</title>
     <content type="html">&lt;p&gt;&lt;strong&gt;THIS IS A SCHEDULED EVENT Dec &lt;var data-var='date'&gt;17&lt;/var&gt;, &lt;var data-var='time'&gt;18:00&lt;/var&gt; - &lt;var data-var='time'&gt;21:00&lt;/var&gt; MST&lt;/strong&gt;&lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt; 8&lt;/var&gt;, &lt;var data-var='time'&gt;10:22&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - UBCIT will be performing maintenance on the eSAM component and vault servers on December 17, 2026, 18:00-21:00 PT. This change will affect both UBC campuses.&lt;br /&gt;&lt;br /&gt;Users will intermittently not be able to login to any servers managed by eSAM, nor retrieve any credentials via the eSAM Web UI throughout the maintanance window. &lt;br /&gt;&lt;br /&gt;Any connections terminated while a component is being rebooted can be reconnected to the secondary node. All connections will be terminated and users won't be able to reconnect while we patch the vault servers (which typically lasts around 30 minutes) during this window. &lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:status.it.ubc.ca,2005:Incident/32261791</id>
+    <published>2026-12-16T09:00:00-07:00</published>
+    <updated>2026-12-15T16:34:29-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://status.it.ubc.ca/incidents/wcz9blp7p9g3"/>
+    <title>Update: M365 SharePoint News Digest Emails</title>
+    <content type="html">&lt;p&gt;&lt;strong&gt;THIS IS A SCHEDULED EVENT Dec &lt;var data-var='date'&gt;16&lt;/var&gt;, &lt;var data-var='time'&gt;09:00&lt;/var&gt; - &lt;var data-var='time'&gt;09:30&lt;/var&gt; MST&lt;/strong&gt;&lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;15&lt;/var&gt;, &lt;var data-var='time'&gt;16:34&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - Effective Wednesday, December 16, 2026, UBC will disable automatically generated M365 SharePoint News Digest emails in M365.&lt;br /&gt;&lt;br /&gt;These emails currently provide personalized summaries of M365 SharePoint News posts based on user relevance, followed sites, and M365 SharePoint activity.&lt;br /&gt;&lt;br /&gt;What is changing&lt;br /&gt;&lt;br /&gt;•	Automatic M365 SharePoint News Digest emails will no longer be sent.&lt;br /&gt;•	M365 SharePoint News posts will remain accessible through M365 SharePoint sites.&lt;br /&gt;•	Site owners and content authors can continue to manually send News posts or News Digests by email to their intended recipients.&lt;br /&gt;&lt;br /&gt;No action is required. This change does not affect the ability to create, publish, or manually share M365 SharePoint News posts. &lt;/p&gt;</content>
   </entry>
   <entry>
     <id>tag:status.it.ubc.ca,2005:Incident/31990678</id>
@@ -175,37 +207,5 @@
     <link rel="alternate" type="text/html" href="https://status.it.ubc.ca/incidents/29psythnp0qt"/>
     <title>CWL MyAccount Maintenance on December 9, 2026 10:30 - 11:30 PT</title>
     <content type="html">&lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt; 9&lt;/var&gt;, &lt;var data-var='time'&gt;11:31&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Completed&lt;/strong&gt; - The scheduled maintenance has been completed. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt; 9&lt;/var&gt;, &lt;var data-var='time'&gt;10:31&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;In progress&lt;/strong&gt; - Scheduled maintenance is currently in progress. We will provide updates as necessary. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt; 9&lt;/var&gt;, &lt;var data-var='time'&gt;10:30&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - The UBC myAccount service will be undergoing maintenance on December 9, 2026 10:30 - 11:30 PT&lt;br /&gt;There is an anticipated service interuption of 5 - 10  minutes during the maintenance window. &lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:status.it.ubc.ca,2005:Incident/32177301</id>
-    <published>2026-12-09T11:18:46-07:00</published>
-    <updated>2026-12-09T11:18:46-07:00</updated>
-    <link rel="alternate" type="text/html" href="https://status.it.ubc.ca/incidents/958z2xgwp6jn"/>
-    <title>UBC IT System Maintenace, December 7, 2026</title>
-    <content type="html">&lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt; 9&lt;/var&gt;, &lt;var data-var='time'&gt;11:18&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Resolved&lt;/strong&gt; - This incident has been resolved. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt; 7&lt;/var&gt;, &lt;var data-var='time'&gt;15:38&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Update&lt;/strong&gt; - UBC IT is performing some system maintenance tonight. &lt;br /&gt;&lt;br /&gt;No impacts are anticipated, however if you experience any difficulties please &lt;a href="https://it.ubc.ca/got-question-about-it-products-and-support#itsc"&gt;log a ticket with the ITSC&lt;/a&gt; or your local IT team. &lt;br /&gt;&lt;br /&gt;We appreciate your patience and understanding. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt; 7&lt;/var&gt;, &lt;var data-var='time'&gt;15:30&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Investigating&lt;/strong&gt; - UBC IT is performing some system maintenance tonight.&lt;br /&gt;We appreciate your patience and understanding. &lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:status.it.ubc.ca,2005:Incident/32194328</id>
-    <published>2026-12-11T16:37:09-07:00</published>
-    <updated>2026-12-11T16:37:09-07:00</updated>
-    <link rel="alternate" type="text/html" href="https://status.it.ubc.ca/incidents/x53wp3tpxy3k"/>
-    <title>Critical Security Vulnerability - Certain Microsoft Web Servers and Applications - Immediate Attention Required</title>
-    <content type="html">&lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt; 9&lt;/var&gt;, &lt;var data-var='time'&gt;11:04&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Identified&lt;/strong&gt; - &lt;a href="https://www.cyber.gc.ca/en/alerts-advisories/al26-030-critical-vulnerability-impacting-microsoft-net-framework-aspnet-cve-2026-142748"&gt;AL26-030 - Critical vulnerability impacting Microsoft .NET Framework and ASP.NET - CVE-2026-142748&lt;/a&gt;&lt;br /&gt;&lt;br /&gt;IT teams are working on updates now, prioritizing systems accessible from the internet. Affected systems may be temporarily unavailable while these essential updates take place.&lt;br /&gt;&lt;br /&gt;Thank you for your patience and understanding. &lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:status.it.ubc.ca,2005:Incident/32193291</id>
-    <published>2026-12-09T10:00:07-07:00</published>
-    <updated>2026-12-09T10:00:07-07:00</updated>
-    <link rel="alternate" type="text/html" href="https://status.it.ubc.ca/incidents/y9pfn5n1sx7w"/>
-    <title>UBC Identity Broker Maintenance December 8, 2026 15:30-16:30 PCT</title>
-    <content type="html">&lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt; 9&lt;/var&gt;, &lt;var data-var='time'&gt;10:00&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Completed&lt;/strong&gt; - The scheduled maintenance has been completed. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt; 9&lt;/var&gt;, &lt;var data-var='time'&gt;09:00&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;In progress&lt;/strong&gt; - Scheduled maintenance is currently in progress. We will provide updates as necessary. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt; 9&lt;/var&gt;, &lt;var data-var='time'&gt;08:54&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - The UBC Identity Broker will be undergoing maintenance on Tuesday December 8, 2026 (15:30-16:30PT) .&lt;br /&gt;&lt;br /&gt;Users with Sauder Recruitment and Admissions System (SRAS) accounts may intermittently not be able to authenticate for the duration of the maintennace window.&lt;br /&gt;&lt;br /&gt;All other UBC Identity Broker authentication and authorization will be unimpacted. &lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:status.it.ubc.ca,2005:Incident/32186615</id>
-    <published>2026-12-08T18:00:07-07:00</published>
-    <updated>2026-12-08T18:00:08-07:00</updated>
-    <link rel="alternate" type="text/html" href="https://status.it.ubc.ca/incidents/6bld72d3lc1h"/>
-    <title>H5P Open Hub Maintenance December 8, 2026 12:00 PCT - 18:00 PCT</title>
-    <content type="html">&lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt; 8&lt;/var&gt;, &lt;var data-var='time'&gt;18:00&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Completed&lt;/strong&gt; - The scheduled maintenance has been completed. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt; 8&lt;/var&gt;, &lt;var data-var='time'&gt;15:31&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;In progress&lt;/strong&gt; - Scheduled maintenance is currently in progress. We will provide updates as necessary. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt; 8&lt;/var&gt;, &lt;var data-var='time'&gt;15:30&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - Effective 12:00 PCT, the H5P Open Hub (h5p.open.ubc.ca) is currently undergoing maintenance. We expect that it will be available by 6:00 p.m. PCT.&lt;br /&gt; &lt;br /&gt;Access to the H5P Open Hub and interactive content that is hosted on the H5P Open Hub and embedded within Canvas and UBC Blogs are temporarily unavailable. &lt;/p&gt;</content>
   </entry>
 </feed>
