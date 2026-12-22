@@ -4,7 +4,7 @@
   <link rel="alternate" type="text/html" href="https://status.it.ubc.ca"/>
   <link rel="self" type="application/atom+xml" href="https://status.it.ubc.ca/history.atom"/>
   <title>UBC Status - Incident History</title>
-  <updated>2026-12-21T16:09:38-07:00</updated>
+  <updated>2026-12-22T06:09:24-07:00</updated>
   <author>
     <name>UBC</name>
   </author>
@@ -98,11 +98,11 @@
   </entry>
   <entry>
     <id>tag:status.it.ubc.ca,2005:Incident/32321109</id>
-    <published>2026-12-21T16:09:38-07:00</published>
-    <updated>2026-12-21T16:09:38-07:00</updated>
+    <published>2026-12-21T17:32:55-07:00</published>
+    <updated>2026-12-21T17:32:55-07:00</updated>
     <link rel="alternate" type="text/html" href="https://status.it.ubc.ca/incidents/ppcqd1z23csy"/>
     <title>Intermittent Email Delivery Issues, December 21, 2026, 15:15 PCT</title>
-    <content type="html">&lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;21&lt;/var&gt;, &lt;var data-var='time'&gt;16:09&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Monitoring&lt;/strong&gt; - Services have been restored. UBC IT technicians are monitoring the delivery of delayed emails. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;21&lt;/var&gt;, &lt;var data-var='time'&gt;15:17&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Investigating&lt;/strong&gt; - Inbound email delivery from off-campus email to M365 Exchange Online mailboxes is currently delayed. Email delivery from mailboxes hosted "on-prem", such as application mailboxes and some shared/generic mailboxes, may also be affected. &lt;br /&gt;&lt;br /&gt;Email delivery between M365 Exchange Online Mailboxes, and to external addresses, is unaffected. &lt;br /&gt;&lt;br /&gt;Delayed emails are queued and will be delivered when service is restored. &lt;br /&gt;&lt;br /&gt;UBC IT technicians are investigating. &lt;/p&gt;</content>
+    <content type="html">&lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;21&lt;/var&gt;, &lt;var data-var='time'&gt;17:32&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Resolved&lt;/strong&gt; - The issue has been resolved &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;21&lt;/var&gt;, &lt;var data-var='time'&gt;16:09&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Monitoring&lt;/strong&gt; - Services have been restored. UBC IT technicians are monitoring the delivery of delayed emails. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;21&lt;/var&gt;, &lt;var data-var='time'&gt;15:17&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Investigating&lt;/strong&gt; - Inbound email delivery from off-campus email to M365 Exchange Online mailboxes is currently delayed. Email delivery from mailboxes hosted "on-prem", such as application mailboxes and some shared/generic mailboxes, may also be affected. &lt;br /&gt;&lt;br /&gt;Email delivery between M365 Exchange Online Mailboxes, and to external addresses, is unaffected. &lt;br /&gt;&lt;br /&gt;Delayed emails are queued and will be delivered when service is restored. &lt;br /&gt;&lt;br /&gt;UBC IT technicians are investigating. &lt;/p&gt;</content>
   </entry>
   <entry>
     <id>tag:status.it.ubc.ca,2005:Incident/32319841</id>
