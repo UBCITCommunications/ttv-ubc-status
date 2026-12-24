@@ -4,7 +4,7 @@
   <link rel="alternate" type="text/html" href="https://status.it.ubc.ca"/>
   <link rel="self" type="application/atom+xml" href="https://status.it.ubc.ca/history.atom"/>
   <title>UBC Status - Incident History</title>
-  <updated>2026-12-24T06:02:12-07:00</updated>
+  <updated>2026-12-24T15:20:02-07:00</updated>
   <author>
     <name>UBC</name>
   </author>
@@ -82,11 +82,19 @@
   </entry>
   <entry>
     <id>tag:status.it.ubc.ca,2005:Incident/32331293</id>
-    <published>2026-12-24T08:00:00-07:00</published>
-    <updated>2026-12-22T15:00:05-07:00</updated>
+    <published>2026-12-24T14:00:07-07:00</published>
+    <updated>2026-12-24T14:00:07-07:00</updated>
     <link rel="alternate" type="text/html" href="https://status.it.ubc.ca/incidents/sdl0lq5c0c4f"/>
     <title>Learning Tool Maintenance December 24, 2026, 08:00-14:00 PCT</title>
-    <content type="html">&lt;p&gt;&lt;strong&gt;THIS IS A SCHEDULED EVENT Dec &lt;var data-var='date'&gt;24&lt;/var&gt;, &lt;var data-var='time'&gt;08:00&lt;/var&gt; - &lt;var data-var='time'&gt;14:00&lt;/var&gt; MST&lt;/strong&gt;&lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;22&lt;/var&gt;, &lt;var data-var='time'&gt;15:00&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - ComPAIR, iPeer, UBC Exam Card Scanner and UBC Wiki may be unavailable briefly during maintenance on December 24, 2026, 08:00-14:00 PCT &lt;/p&gt;</content>
+    <content type="html">&lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;24&lt;/var&gt;, &lt;var data-var='time'&gt;14:00&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Completed&lt;/strong&gt; - The scheduled maintenance has been completed. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;24&lt;/var&gt;, &lt;var data-var='time'&gt;08:00&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;In progress&lt;/strong&gt; - Scheduled maintenance is currently in progress. We will provide updates as necessary. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;22&lt;/var&gt;, &lt;var data-var='time'&gt;15:00&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - ComPAIR, iPeer, UBC Exam Card Scanner and UBC Wiki may be unavailable briefly during maintenance on December 24, 2026, 08:00-14:00 PCT &lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:status.it.ubc.ca,2005:Incident/32348135</id>
+    <published>2026-12-24T11:28:52-07:00</published>
+    <updated>2026-12-24T11:28:52-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://status.it.ubc.ca/incidents/qpc1szlmdl8l"/>
+    <title>Official Document Management Tool (ODMT) Experiencing Higher-than-Normal Demand</title>
+    <content type="html">&lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;24&lt;/var&gt;, &lt;var data-var='time'&gt;11:28&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Investigating&lt;/strong&gt; - The Official Document Management Tool (ODMT) is experiencing higher-than-normal demand. Students may encounter an error when using the tool. If you experience an error, please try again later. &lt;/p&gt;</content>
   </entry>
   <entry>
     <id>tag:status.it.ubc.ca,2005:Incident/32331282</id>
@@ -199,13 +207,5 @@
     <link rel="alternate" type="text/html" href="https://status.it.ubc.ca/incidents/bbzh48rzxcnf"/>
     <title>EASD Email Handler Configuration Update - December 16, 2026 - 15:30 PT - 17:00 PT</title>
     <content type="html">&lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;16&lt;/var&gt;, &lt;var data-var='time'&gt;17:30&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Completed&lt;/strong&gt; - The scheduled maintenance has been completed. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;16&lt;/var&gt;, &lt;var data-var='time'&gt;17:15&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;In progress&lt;/strong&gt; - Scheduled maintenance is currently in progress. We will provide updates as necessary. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;16&lt;/var&gt;, &lt;var data-var='time'&gt;17:07&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - As part of important precautionary measure, secrets are being reset for our ubc--email-handler-monitor application.&lt;br /&gt;&lt;br /&gt;These update is part of an ongoing effort to harden systems to maintain infrastructure stability, reliability, and security.&lt;br /&gt;&lt;br /&gt;Service Impact:&lt;br /&gt;&lt;br /&gt;No downtime or impact to EASD production applications.&lt;br /&gt;No disruption to business services is anticipated.&lt;br /&gt;No impact to IAM.&lt;br /&gt;No action is required from EASD API consumers. &lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:status.it.ubc.ca,2005:Incident/32261791</id>
-    <published>2026-12-16T09:30:07-07:00</published>
-    <updated>2026-12-16T09:30:07-07:00</updated>
-    <link rel="alternate" type="text/html" href="https://status.it.ubc.ca/incidents/wcz9blp7p9g3"/>
-    <title>Update: M365 SharePoint News Digest Emails</title>
-    <content type="html">&lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;16&lt;/var&gt;, &lt;var data-var='time'&gt;09:30&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Completed&lt;/strong&gt; - The scheduled maintenance has been completed. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;16&lt;/var&gt;, &lt;var data-var='time'&gt;09:00&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;In progress&lt;/strong&gt; - Scheduled maintenance is currently in progress. We will provide updates as necessary. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;15&lt;/var&gt;, &lt;var data-var='time'&gt;16:34&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - Effective Wednesday, December 16, 2026, UBC will disable automatically generated M365 SharePoint News Digest emails in M365.&lt;br /&gt;&lt;br /&gt;These emails currently provide personalized summaries of M365 SharePoint News posts based on user relevance, followed sites, and M365 SharePoint activity.&lt;br /&gt;&lt;br /&gt;What is changing&lt;br /&gt;&lt;br /&gt;•	Automatic M365 SharePoint News Digest emails will no longer be sent.&lt;br /&gt;•	M365 SharePoint News posts will remain accessible through M365 SharePoint sites.&lt;br /&gt;•	Site owners and content authors can continue to manually send News posts or News Digests by email to their intended recipients.&lt;br /&gt;&lt;br /&gt;No action is required. This change does not affect the ability to create, publish, or manually share M365 SharePoint News posts. &lt;/p&gt;</content>
   </entry>
 </feed>
