@@ -4,7 +4,7 @@
   <link rel="alternate" type="text/html" href="https://status.it.ubc.ca"/>
   <link rel="self" type="application/atom+xml" href="https://status.it.ubc.ca/history.atom"/>
   <title>UBC Status - Incident History</title>
-  <updated>2026-12-29T07:00:10-07:00</updated>
+  <updated>2026-12-29T15:49:20-07:00</updated>
   <author>
     <name>UBC</name>
   </author>
@@ -66,11 +66,11 @@
   </entry>
   <entry>
     <id>tag:status.it.ubc.ca,2005:Incident/32206677</id>
-    <published>2026-12-29T08:00:00-07:00</published>
-    <updated>2026-12-29T07:00:10-07:00</updated>
+    <published>2026-12-29T12:00:07-07:00</published>
+    <updated>2026-12-29T12:00:07-07:00</updated>
     <link rel="alternate" type="text/html" href="https://status.it.ubc.ca/incidents/8ppzxgcc3mvm"/>
     <title>Okanagan Campus Network Maintenance December 29, 2026 08:00 – 12:00 PCT</title>
-    <content type="html">&lt;p&gt;&lt;strong&gt;THIS IS A SCHEDULED EVENT Dec &lt;var data-var='date'&gt;29&lt;/var&gt;, &lt;var data-var='time'&gt;08:00&lt;/var&gt; - &lt;var data-var='time'&gt;12:00&lt;/var&gt; MST&lt;/strong&gt;&lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;10&lt;/var&gt;, &lt;var data-var='time'&gt;14:28&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - Change Summary – UBCO Academic Access Network Software Upgrade&lt;br /&gt;Scheduled Window: December 29, 2026, Tuesday, between 8:00 and 12:00 PCT.&lt;br /&gt;Purpose: Software upgrade on Cisco Catalyst 9300 and 9350 switches.&lt;br /&gt;Upgrade Path: Cisco IOS-XE 17.15.05 → 17.18.04 (Cisco-recommended release).&lt;br /&gt;Impact: Intermittent wired and wireless network interruptions may occur during the maintenance window in the listed buildings.&lt;br /&gt;Buildings Affected: ART, ASC, CCF, CHP, COM, DAY, EDL, EME, FIP, GEO, IA1, IP1, KAL, LIB, LM Suite 600, UCH, OM1, PGF, SCI, UNI, QOT, PBV, NCH &lt;/p&gt;</content>
+    <content type="html">&lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;29&lt;/var&gt;, &lt;var data-var='time'&gt;12:00&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Completed&lt;/strong&gt; - The scheduled maintenance has been completed. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;29&lt;/var&gt;, &lt;var data-var='time'&gt;08:00&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;In progress&lt;/strong&gt; - Scheduled maintenance is currently in progress. We will provide updates as necessary. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;10&lt;/var&gt;, &lt;var data-var='time'&gt;14:28&lt;/var&gt; MST&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - Change Summary – UBCO Academic Access Network Software Upgrade&lt;br /&gt;Scheduled Window: December 29, 2026, Tuesday, between 8:00 and 12:00 PCT.&lt;br /&gt;Purpose: Software upgrade on Cisco Catalyst 9300 and 9350 switches.&lt;br /&gt;Upgrade Path: Cisco IOS-XE 17.15.05 → 17.18.04 (Cisco-recommended release).&lt;br /&gt;Impact: Intermittent wired and wireless network interruptions may occur during the maintenance window in the listed buildings.&lt;br /&gt;Buildings Affected: ART, ASC, CCF, CHP, COM, DAY, EDL, EME, FIP, GEO, IA1, IP1, KAL, LIB, LM Suite 600, UCH, OM1, PGF, SCI, UNI, QOT, PBV, NCH &lt;/p&gt;</content>
   </entry>
   <entry>
     <id>tag:status.it.ubc.ca,2005:Incident/32319079</id>
